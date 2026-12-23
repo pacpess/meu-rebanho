@@ -1,0 +1,4 @@
+rebanho-*.json
+*.pdf
+.wrangler/
+node_modules/

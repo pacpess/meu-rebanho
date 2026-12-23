@@ -10,6 +10,6 @@ Os dados ficam somente no aparelho de quem usa. Nada é enviado para este reposi
 3. Abra pelo ícone uma vez ainda com internet. Depois ele funciona offline.
 
 ## Publicar mudanças
-O app fica em `public/` e é publicado pelo Cloudflare a cada envio para `main`. Aumente a versão em `public/sw.js`; sem isso os aparelhos continuam com a versão antiga.
+O app fica em `docs/` e é publicado pelo GitHub Pages a cada envio para `main`. Aumente a versão em `docs/sw.js`; sem isso os aparelhos continuam com a versão antiga.
 
 Fontes Barlow sob a licença SIL OFL (`fontes/LICENSE`).

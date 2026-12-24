@@ -1,5 +1,5 @@
 // Ao publicar mudanças no app, aumente o número da versão.
-const V='rebanho-1';
+const V='rebanho-2';
 const ARQ=['./','app.css','app.js','manifest.webmanifest','icones/180.png','icones/192.png','icones/512.png','fontes/barlow-latin-400-normal.woff2','fontes/barlow-latin-600-normal.woff2','fontes/barlow-semi-condensed-latin-700-normal.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(ARQ.map(a=>new Request(a,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('rebanho-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
